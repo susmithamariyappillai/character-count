@@ -5,8 +5,8 @@ A simple **Character Counter** web application built using **HTML, CSS, and Java
 
 ## 🔗 Links
 
-* **GitHub Repository:** https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
-* **Live Demo:** https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+* **GitHub Repository:** https://github.com/susmithamariyappillai
+* **Live Demo: https://susmithamariyappillai.github.io/character-count/
 
 ## Features
 
@@ -50,6 +50,4 @@ Through this project, I practiced:
 * Getting input values
 * Updating HTML content dynamically
 
-## Live Demo
 
-👉 https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
